@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Form Pendaftaran - PPDB Sekolah Global Nusantara</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Penerimaan Peserta Didik Baru (PPDB) 🎓</h1>
+      <p>Sekolah Global Nusantara • Tahun Ajaran 2026/2027</p>
+    </div>
+  </header>
+
+  <nav>
+    <div class="container nav-wrapper">
+      <a href="index.html">Beranda</a>
+      <a href="alur.html">Alur Pendaftaran</a>
+      <a href="form.html" class="active">Isi Formulir</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="card form-card">
+      <h2>Formulir Biodata Calon Siswa</h2>
+      <p>Mohon isi data berikut dengan benar sesuai dokumen resmi.</p>
+
+      <form id="ppdbForm">
+        <div class="form-group">
+          <label for="nama">Nama Lengkap</label>
+          <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" />
+        </div>
+
+        <div class="form-group">
+          <label for="nik">Nomor Induk Kependudukan (NIK)</label>
+          <input type="number" id="nik" name="nik" placeholder="Masukkan 16 digit NIK" />
+        </div>
+
+        <div class="form-group">
+          <label for="jalur">Jalur Pendaftaran</label>
+          <select id="jalur" name="jalur">
+            <option value="">-- Pilih Jalur --</option>
+            <option value="Zonasi">Zonasi</option>
+            <option value="Prestasi">Prestasi</option>
+            <option value="Afirmasi">Afirmasi</option>
+            <option value="Perpindahan Orang Tua">Perpindahan Orang Tua</option>
+          </select>
+        </div>
+
+        <button type="button" id="submitBtn">Kirim Pendaftaran</button>
+      </form>
+    </section>
+  </main>
+
+  <div id="toast"></div>
+
+  <footer>
+    <p>&copy; 2026 Sekolah Global Nusantara. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
